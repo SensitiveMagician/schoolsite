@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Good Foundation English Medium School</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT POPUP -->
+<div id="announcementPopup" class="popup-overlay">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()">&times;</button>
+    <div class="popup-badge">📢 Important Notice</div>
+    <h2>2026 Admissions Now Open!</h2>
+    <p>Good Foundation English Medium School is currently accepting applications for <strong>Nursery through Grade 6</strong>. Limited seats available. Expanding to Grade 7 in 2027!</p>
+    <div class="popup-highlights">
+      <span>🎓 Quality Education</span>
+      <span>🚌 School Bus Available</span>
+      <span>🏠 Boarding Facilities</span>
+    </div>
+    <a href="#admissions" class="popup-btn" onclick="closePopup()">Apply Now</a>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+  <div class="nav-container">
+    <div class="nav-brand">
+      <div class="logo-wrap">
+        <img id="schoolLogo" src="images/logo.png" alt="Good Foundation School Logo" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex'" />
+        <div id="logoFallback" class="logo-fallback">GF</div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">Good Foundation</span>
+        <span class="brand-sub">English Medium School</span>
+      </div>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#admissions" onclick="closeMenu()">Admissions</a></li>
+      <li><a href="#fee-structure" onclick="closeMenu()">Fee Structure</a></li>
+      <li><a href="#staff" onclick="closeMenu()">Our Staff</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge animate-fade-up">Excellence Since Day One</div>
+    <h1 class="hero-title animate-fade-up delay-1">
+      Good Foundation<br /><em>English Medium School</em>
+    </h1>
+    <p class="hero-subtitle animate-fade-up delay-2">Nurturing Minds. Building Character. Shaping Futures.</p>
+    <p class="hero-desc animate-fade-up delay-3">From Nursery to Grade 6 · Expanding to Grade 7 in 2027</p>
+    <div class="hero-actions animate-fade-up delay-4">
+      <a href="#admissions" class="btn-primary">Apply for Admission</a>
+      <a href="#about" class="btn-outline">Discover Our School</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll to explore</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- QUICK STATS -->
+<section class="stats-bar">
+  <div class="stats-container">
+    <div class="stat-item">
+      <i class="fas fa-user-graduate"></i>
+      <div>
+        <strong>Nursery – Grade 6</strong>
+        <span>Expanding to Grade 7 in 2027</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <i class="fas fa-globe"></i>
+      <div>
+        <strong>8 Subjects</strong>
+        <span>Comprehensive Curriculum</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <i class="fas fa-bus"></i>
+      <div>
+        <strong>School Bus</strong>
+        <span>Safe Daily Transport</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <i class="fas fa-home"></i>
+      <div>
+        <strong>Boarding</strong>
+        <span>Safe Residential Facility</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <i class="fas fa-clock"></i>
+      <div>
+        <strong>Free Aftercare</strong>
+        <span>Until 18:00 Daily</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section about-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Who We Are</span>
+      <h2>About Good Foundation</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-image-col">
+        <div class="about-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&q=80" alt="School Building" class="about-img" />
+          <div class="about-img-badge">
+            <i class="fas fa-award"></i>
+            <span>Academic Excellence</span>
+          </div>
+        </div>
+        <div class="about-img-secondary">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&q=80" alt="Students learning" />
+        </div>
+      </div>
+      <div class="about-content-col">
+        <p class="about-lead">Good Foundation English Medium School is a premier institution committed to providing world-class education in a nurturing and inclusive environment.</p>
+        <p>We believe every child is gifted with unique potential. Our dedicated staff, structured curriculum, and modern facilities create a thriving learning community where academic excellence and character development go hand in hand.</p>
+
+        <div class="mv-tabs">
+          <div class="mv-tab active" onclick="showTab('mission')">Our Mission</div>
+          <div class="mv-tab" onclick="showTab('vision')">Our Vision</div>
+          <div class="mv-tab" onclick="showTab('values')">Our Values</div>
+        </div>
+        <div class="mv-content">
+          <div class="mv-panel active" id="tab-mission">
+            <i class="fas fa-bullseye"></i>
+            <p>To provide high-quality, inclusive education that empowers every learner with knowledge, critical thinking, and moral values — building a strong foundation for lifelong success in an ever-changing world.</p>
+          </div>
+          <div class="mv-panel" id="tab-vision">
+            <i class="fas fa-eye"></i>
+            <p>To be the most trusted centre of academic excellence in the region, producing confident, globally aware, and ethically grounded citizens who lead with integrity and compassion.</p>
+          </div>
+          <div class="mv-panel" id="tab-values">
+            <div class="values-list">
+              <div class="value-chip"><i class="fas fa-star"></i> Excellence</div>
+              <div class="value-chip"><i class="fas fa-hands-helping"></i> Integrity</div>
+              <div class="value-chip"><i class="fas fa-heart"></i> Compassion</div>
+              <div class="value-chip"><i class="fas fa-users"></i> Community</div>
+              <div class="value-chip"><i class="fas fa-lightbulb"></i> Innovation</div>
+              <div class="value-chip"><i class="fas fa-balance-scale"></i> Respect</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS SECTION -->
+<section class="subjects-section section">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-label">What We Teach</span>
+      <h2>Subjects Offered</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="subjects-grid">
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-language"></i></div>
+        <h3>English</h3>
+        <p>Core language mastery, reading and communication skills</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-calculator"></i></div>
+        <h3>Numeracy</h3>
+        <p>Mathematical foundations and logical reasoning</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-flask"></i></div>
+        <h3>Integrated Science</h3>
+        <p>Exploring the natural world through inquiry and discovery</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-book"></i></div>
+        <h3>Sesotho</h3>
+        <p>Mother-tongue literacy and cultural heritage</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-globe-europe"></i></div>
+        <h3>French</h3>
+        <p>International language proficiency and global awareness</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-yin-yang"></i></div>
+        <h3>Chinese (Mandarin)</h3>
+        <p>Global language for future business and culture</p>
+      </div>
+      <div class="subject-card">
+        <div class="subject-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>Computer Literacy</h3>
+        <p>Digital skills and 21st-century technology readiness</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHOOL HOURS -->
+<section class="hours-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Schedule</span>
+      <h2>Operating Hours</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="hours-grid">
+      <div class="hours-card featured">
+        <i class="fas fa-sun"></i>
+        <h3>Monday – Thursday</h3>
+        <div class="hours-time">07:45 <span>AM</span> – 14:30 <span>PM</span></div>
+        <p>Regular school day with full curriculum</p>
+      </div>
+      <div class="hours-card featured">
+        <i class="fas fa-cloud-sun"></i>
+        <h3>Friday</h3>
+        <div class="hours-time">07:45 <span>AM</span> – 13:00 <span>PM</span></div>
+        <p>Shortened school day</p>
+      </div>
+      <div class="hours-card accent">
+        <i class="fas fa-moon"></i>
+        <h3>After Care</h3>
+        <div class="hours-time">Free <span>until</span> 18:00 <span>PM</span></div>
+        <p>Complimentary aftercare every day for all learners</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOARDING & BUS -->
+<section class="facilities-section section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Facilities</span>
+      <h2>Boarding & Transport</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="facilities-grid">
+      <div class="facility-card">
+        <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=600&q=80" alt="Boarding" />
+        <div class="facility-info">
+          <i class="fas fa-home"></i>
+          <h3>Boarding Facility</h3>
+          <p>Our safe and comfortable boarding facility provides a home away from home for learners who live far from the school. Supervised by trained house parents, learners enjoy structured study time, nutritious meals, and a secure environment.</p>
+          <div class="facility-fee">
+            <span>M900 / month</span>
+            <span>M2,700 / quarter</span>
+          </div>
+        </div>
+      </div>
+      <div class="facility-card">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80" alt="School Bus" />
+        <div class="facility-info">
+          <i class="fas fa-bus"></i>
+          <h3>School Bus Service</h3>
+          <p>Our dedicated school bus provides safe, reliable, and punctual transport for learners. Driven by experienced, vetted drivers, the bus follows fixed routes and adheres to strict safety protocols to give parents total peace of mind.</p>
+          <a href="#contact" class="btn-sm">Enquire About Routes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMISSIONS SECTION -->
+<section id="admissions" class="section admissions-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Join Us</span>
+      <h2>Admissions</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="admissions-grid">
+      <div class="admissions-info">
+        <h3>Who Can Apply?</h3>
+        <p>We currently welcome learners from <strong>Nursery through Grade 6</strong>. We are proudly expanding to Grade 7 in <strong>2027</strong>.</p>
+        <div class="grade-pills">
+          <span>Nursery</span><span>Pre-Reception</span><span>Reception</span>
+          <span>Grade 1</span><span>Grade 2</span><span>Grade 3</span>
+          <span>Grade 4</span><span>Grade 5</span><span>Grade 6</span>
+          <span class="coming-soon">Grade 7 (2027)</span>
+        </div>
+
+        <h3 style="margin-top:2rem">Sponsorship & Fee Levy</h3>
+        <div class="info-box">
+          <i class="fas fa-hand-holding-heart"></i>
+          <p>Families with <strong>3 or more children</strong> attending our school qualify for our <strong>Sponsorship and School Fees Levy Programme</strong>. Contact us to learn more about eligibility and how to apply.</p>
+        </div>
+
+        <h3 style="margin-top:2rem">Required Documents</h3>
+        <ul class="doc-list">
+          <li><i class="fas fa-check-circle"></i> Birth Certificate (Certified Copy)</li>
+          <li><i class="fas fa-check-circle"></i> Previous School Report (if applicable)</li>
+          <li><i class="fas fa-check-circle"></i> Parent/Guardian National ID</li>
+          
+        </ul>
+
+        <div class="prospectus-download" id="prospectusSection">
+          <h3><i class="fas fa-file-pdf"></i> School Prospectus</h3>
+          <p>Download our full school prospectus for comprehensive information about our programmes, values, and facilities.</p>
+          <div id="prospectusContainer">
+            <p class="no-prospectus"><em>No prospectus uploaded yet. Admin can upload one below.</em></p>
+          </div>
+          <div class="upload-area" id="uploadArea">
+            <input type="file" id="prospectusUpload" accept=".pdf" style="display:none" onchange="handleProspectusUpload(event)" />
+            <button class="btn-outline-sm" onclick="document.getElementById('prospectusUpload').click()">
+              <i class="fas fa-download"></i>Prospectus (PDF)
+            </button>
+            <p class="upload-hint">Administrators: Upload the school prospectus PDF here for visitors to download.</p>
+          </div>
+        </div>
+      </div>
+      <div class="admissions-form-col">
+        <div class="enquiry-form">
+          <h3>Admission Enquiry</h3>
+          <p>Fill in the form below and we will get in touch with you shortly.</p>
+          <div class="form-group">
+            <label>Parent/Guardian Full Name</label>
+            <input type="text" placeholder="e.g. Thabo Mokoena" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+266 xxxx xxxx" />
+          </div>
+          <div class="form-group">
+            <label>Learner's Name</label>
+            <input type="text" placeholder="Child's full name" />
+          </div>
+          <div class="form-group">
+            <label>Grade Applying For</label>
+            <select>
+              <option value="">Select Grade</option>
+              <option>Nursery</option>
+              <option>Pre-Reception</option>
+              <option>Reception</option>
+              <option>Grade 1</option>
+              <option>Grade 2</option>
+              <option>Grade 3</option>
+              <option>Grade 4</option>
+              <option>Grade 5</option>
+              <option>Grade 6</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Interested In</label>
+            <div class="checkbox-row">
+              <label class="check-label"><input type="checkbox" /> Boarding</label>
+              <label class="check-label"><input type="checkbox" /> School Bus</label>
+              <label class="check-label"><input type="checkbox" /> Aftercare</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Message (optional)</label>
+            <textarea placeholder="Any additional questions or information..."></textarea>
+          </div>
+          <button class="btn-primary full-width" onclick="submitEnquiry()">Submit Enquiry</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEE STRUCTURE SECTION -->
+<section id="fee-structure" class="section fees-section">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-label">Fees</span>
+      <h2>Fee Structure</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Transparent, affordable fees with flexible payment plans.</p>
+    </div>
+    <div class="fee-toggle">
+      <button class="fee-tab active" onclick="showFees('monthly')">Monthly Plan</button>
+      <button class="fee-tab" onclick="showFees('quarterly')">Quarterly Plan</button>
+      <button class="fee-tab" onclick="showFees('boarding')">Boarding</button>
+    </div>
+
+    <div id="fees-monthly" class="fee-panel active">
+      <div class="fee-note"><i class="fas fa-info-circle"></i> Monthly fees are payable <strong>before the 1st of each month</strong>.</div>
+      <div class="fee-cards">
+        <div class="fee-card">
+          <div class="fee-level">Nursery</div>
+          <div class="fee-amount">M250<span>/month</span></div>
+          <ul>
+            <li>Full daily programme</li>
+            <li>Play-based learning</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+        <div class="fee-card highlight">
+          <div class="fee-badge">Most Popular</div>
+          <div class="fee-level">Pre-Reception & Reception</div>
+          <div class="fee-amount">M300<span>/month</span></div>
+          <ul>
+            <li>Full daily programme</li>
+            <li>Literacy & numeracy focus</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+        <div class="fee-card">
+          <div class="fee-level">Primary (Grade 1–6)</div>
+          <div class="fee-amount">M350<span>/month</span></div>
+          <ul>
+            <li>Full subject curriculum</li>
+            <li>8 core subjects</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="fees-quarterly" class="fee-panel">
+      <div class="fee-note"><i class="fas fa-info-circle"></i> Quarterly plan covers.</div>
+      <div class="fee-cards">
+        <div class="fee-card">
+          <div class="fee-level">Nursery</div>
+          <div class="fee-amount">M750<span>/quarter</span></div>
+          <ul>
+            <li>Term coverage</li>
+            <li>Paid at term start</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+        <div class="fee-card highlight">
+          <div class="fee-badge">Best Value</div>
+          <div class="fee-level">Pre-Reception & Reception</div>
+          <div class="fee-amount">M900<span>/quarter</span></div>
+          <ul>
+            <li>3-month term coverage</li>
+            <li>Paid at term start</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+        <div class="fee-card">
+          <div class="fee-level">Primary (Grade 1–6)</div>
+          <div class="fee-amount">M1,050<span>/quarter</span></div>
+          <ul>
+            <li>3-month term coverage</li>
+            <li>Paid at term start</li>
+            <li>Free aftercare until 18:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="fees-boarding" class="fee-panel">
+      <div class="fee-note"><i class="fas fa-info-circle"></i> Boarding fees cover accommodation, supervision, and structured study time.</div>
+      <div class="fee-cards centered">
+        <div class="fee-card">
+          <div class="fee-level">Monthly Boarding</div>
+          <div class="fee-amount">M900<span>/month</span></div>
+          <ul>
+            <li>Safe accommodation</li>
+            <li>Supervised study sessions</li>
+            <li>Nutritious meals</li>
+            <li>Trained house parents</li>
+          </ul>
+        </div>
+        <div class="fee-card highlight">
+          <div class="fee-badge">Save More</div>
+          <div class="fee-level">Quarterly Boarding</div>
+          <div class="fee-amount">M2,700<span>/quarter</span></div>
+          <ul>
+            <li>3-month boarding plan</li>
+            <li>Supervised study sessions</li>
+            <li>Nutritious meals</li>
+            <li>Trained house parents</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="sponsorship-banner">
+      <i class="fas fa-hand-holding-heart"></i>
+      <div>
+        <h3>Sponsorship & Fees Levy</h3>
+        <p>Families with <strong>3 or more children</strong> enrolled at our school may qualify for a special sponsorship and fees levy. <a href="#contact">Contact us</a> to find out more.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF SECTION -->
+<section id="staff" class="section staff-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Meet the Team</span>
+      <h2>Our Staff</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Dedicated, qualified, and passionate professionals committed to your child's growth.</p>
+    </div>
+
+    <div class="staff-category">
+      <h3 class="category-title"><i class="fas fa-crown"></i> Leadership</h3>
+      <div class="staff-grid leadership">
+        <div class="staff-card principal">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80" alt="Principal" />
+            <div class="staff-overlay">
+              <p>Providing visionary leadership and academic direction for the entire school community.</p>
+            </div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge principal-badge">Principal</div>
+            <h4>Mamokhoele Ramaqabe</h4>
+            <p>M.Ed. Educational Leadership</p>
+          </div>
+        </div>
+        <div class="staff-card deputy">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=400&q=80" alt="Deputy Principal" />
+            <div class="staff-overlay">
+              <p>Supporting school operations, curriculum implementation and learner welfare.</p>
+            </div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge deputy-badge">Admin</div>
+            <h4>Malehola Lesitsi</h4>
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="staff-category">
+      <h3 class="category-title"><i class="fas fa-chalkboard-teacher"></i> Class Teachers</h3>
+      <div class="staff-grid teachers">
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&q=80" alt="Nursery Teacher" />
+            <div class="staff-overlay"><p>Guiding our youngest learners with patience and creativity.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Nursery</div>
+            <h4>Mothae</h4>
+            <p>Diploma in Early Childhood</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?w=400&q=80" alt="Pre-Reception Teacher" />
+            <div class="staff-overlay"><p>Building foundational skills through play and structured learning.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Pre-Reception</div>
+            <h4>Limpho </h4>
+            <p>B.Ed. Early Childhood Education</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1598966739654-5e9a252d8c0e?w=400&q=80" alt="Reception Teacher" />
+            <div class="staff-overlay"><p>Preparing learners for primary school with a love of learning.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Reception</div>
+            <h4>Reitumetse</h4>
+            <p>B.Ed. Primary Education</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1546961342-ea5f62d5a27b?w=400&q=80" alt="Grade 1 Teacher" />
+            <div class="staff-overlay"><p>Fostering curiosity and confidence in our Grade 1 learners.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 1</div>
+            <h4>Dorcas Mphafi</h4>
+            <p>B.Ed. Primary Education</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80" alt="Grade 2 Teacher" />
+            <div class="staff-overlay"><p>Building literacy and numeracy with enthusiasm and care.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 2</div>
+            <h4>Mosa Letlatsa</h4>
+            <p>B.Ed. Primary Education</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Grade 3 Teacher" />
+            <div class="staff-overlay"><p>Developing independent thinkers and problem-solvers.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 3</div>
+            <h4>Lipuo Tlali</h4>
+            <p>B.Sc.Ed. Mathematics & Science</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b5d4?w=400&q=80" alt="Grade 4 Teacher" />
+            <div class="staff-overlay"><p>Inspiring creativity and academic rigour in middle primary.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 4</div>
+            <h4>Mabakoena Thuube</h4>
+            <p>B.Ed. Primary Education</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Grade 5 Teacher" />
+            <div class="staff-overlay"><p>Nurturing critical thinking and analytical skills.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 5</div>
+            <h4>Montle</h4>
+            <p>B.Ed. Languages & Humanities</p>
+          </div>
+        </div>
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80" alt="Grade 6 Teacher" />
+            <div class="staff-overlay"><p>Preparing learners for the transition to senior primary.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge">Grade 6</div>
+            <h4>Malehola Lesitsi</h4>
+            <p>B.Ed. Primary Education</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="staff-category">
+      <h3 class="category-title"><i class="fas fa-moon"></i> Aftercare</h3>
+      <div class="staff-grid aftercare">
+        <div class="staff-card">
+          <div class="staff-photo">
+            <img src="https://images.unsplash.com/photo-1590156562745-5dc73f2e16dc?w=400&q=80" alt="Aftercare Teacher" />
+            <div class="staff-overlay"><p>Providing safe, engaging, and nurturing aftercare for all learners until 18:00.</p></div>
+          </div>
+          <div class="staff-info">
+            <div class="staff-badge aftercare-badge">Aftercare Teacher</div>
+            <h4>Malerato Thetsane</h4>
+            <p>Cert. in Child Care & Development</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Get In Touch</span>
+      <h2>Contact Us</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Reach Out to Us</h3>
+        <p>We'd love to hear from you. Whether you have a question about admissions, fees, or our programmes, our team is ready to assist.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Location</strong>
+              <p>Qoaling, Highlanders<br />Maseru, Lesotho<br />Good Foundation English Medium School</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Call Us</strong>
+              <p><a href="tel:+26656957958">+266 5695 7958</a><br /><a href="tel:+26663410849">+266 6341 0849</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <p><a href="https://wa.me/+26656957958" target="_blank">+266 5695 7958</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+            <div>
+              <strong>Facebook</strong>
+              <p><a href="https://facebook.com/GoodFoundationEngMed" target="_blank">Good Foundation English Medium School</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="social-row">
+          <a href="https://wa.me/26656957958" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          <a href="https://facebook.com/GoodFoundationEngMed" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+          <a href="tel:+26663410849" class="social-btn call"><i class="fas fa-phone-alt"></i> Call</a>
+        </div>
+      </div>
+      <div class="contact-map">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55226.89895553296!2d27.47066!3d-29.31667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e8d0a9e6e9ca7c9%3A0x3a3c5e8c5a5b5e5d!2sMaseru%2C%20Lesotho!5e0!3m2!1sen!2s!4v1234567890"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="logo.png" alt="Logo" onerror="this.style.display='none'" />
+        <span>Good Foundation<br /><em>English Medium School</em></span>
+      </div>
+      <p>Nurturing minds, building character, and shaping futures — one learner at a time.</p>
+      <div class="footer-social">
+        <a href="https://wa.me/26656957958" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://facebook.com/GoodFoundationEngMed" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="tel:+26663410849"><i class="fas fa-phone-alt"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#fee-structure">Fee Structure</a></li>
+        <li><a href="#staff">Our Staff</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-info">
+      <h4>School Hours</h4>
+      <p><strong>Mon – Thu:</strong> 07:45 – 14:30</p>
+      <p><strong>Friday:</strong> 07:45 – 13:00</p>
+      <p><strong>Aftercare:</strong> Free until 18:00</p>
+      <h4 style="margin-top:1.5rem">Grades Offered</h4>
+      <p>Nursery · Pre-Reception · Reception<br />Grade 1 – 6 (Grade 7 in 2027)</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Good Foundation English Medium School · Maseru, Lesotho · All Rights Reserved</p>
+  </div>
+</footer>
+
+<div id="toastNotification" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
